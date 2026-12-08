@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1 — 2026-12-08
+
+- `capture.mjs`: an unreachable URL no longer crashes the run; it is recorded in `capture.json` as `error`
+  with a hint to start the dev server, and the other pages are still captured.
+
 ## 0.1.0 — 2026-12-08
 
 First public version.

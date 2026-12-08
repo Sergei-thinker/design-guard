@@ -1,6 +1,6 @@
 {
   "name": "design-guard",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Design review for AI-built UI: checks a change against your DESIGN.md using screenshots, reports at most 3 must-fix issues and proposes DESIGN.md updates.",
   "author": {
     "name": "Sergei Durgalian",

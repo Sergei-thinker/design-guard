@@ -10,7 +10,7 @@
       "name": "design-guard",
       "source": "./",
       "description": "Design review for AI-built UI against your DESIGN.md: screenshots, top-3 must-fix, DESIGN.md updates.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }

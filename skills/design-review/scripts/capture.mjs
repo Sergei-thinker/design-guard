@@ -135,9 +135,16 @@ const log = [];
 try {
   for (const url of opts.urls) {
     for (const width of opts.widths) {
-      const r = await capture(page, url, width, opts.height, outDir, opts.keepFixed);
-      log.push(r);
-      console.log(`${url} @${width}: ${r.files.length} file(s), hidden ${r.hidden.length}, broken images ${r.brokenImages.length}`);
+      try {
+        const r = await capture(page, url, width, opts.height, outDir, opts.keepFixed);
+        log.push(r);
+        console.log(`${url} @${width}: ${r.files.length} file(s), hidden ${r.hidden.length}, broken images ${r.brokenImages.length}`);
+      } catch (e) {
+        const reason = String(e.message || e).split("\n")[0];
+        log.push({ url, width, error: reason });
+        console.error(`${url} @${width}: FAILED — ${reason}. Is the dev/preview server running at this address?`);
+        process.exitCode = 1;
+      }
     }
   }
 } finally {
