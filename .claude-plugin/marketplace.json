@@ -1,0 +1,16 @@
+{
+  "name": "design-guard",
+  "description": "design-guard: design review for AI-built UI against your DESIGN.md.",
+  "owner": {
+    "name": "Sergei Durgalian",
+    "url": "https://create-products.com/en/"
+  },
+  "plugins": [
+    {
+      "name": "design-guard",
+      "source": "./",
+      "description": "Design review for AI-built UI against your DESIGN.md: screenshots, top-3 must-fix, DESIGN.md updates.",
+      "version": "0.1.0"
+    }
+  ]
+}

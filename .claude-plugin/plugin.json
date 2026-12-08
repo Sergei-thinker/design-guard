@@ -1,0 +1,13 @@
+{
+  "name": "design-guard",
+  "version": "0.1.0",
+  "description": "Design review for AI-built UI: checks a change against your DESIGN.md using screenshots, reports at most 3 must-fix issues and proposes DESIGN.md updates.",
+  "author": {
+    "name": "Sergei Durgalian",
+    "url": "https://create-products.com/en/"
+  },
+  "homepage": "https://github.com/Sergei-thinker/design-guard",
+  "repository": "https://github.com/Sergei-thinker/design-guard",
+  "license": "MIT",
+  "keywords": ["design-system", "design-review", "DESIGN.md", "ui", "screenshots", "claude-code"]
+}
