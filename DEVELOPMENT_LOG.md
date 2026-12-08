@@ -23,4 +23,4 @@
 - [ ] Установка через `/plugin marketplace add` — после публикации на GitHub
 
 #### Статус
-⏳ Собрано и закоммичено локально. Публикация на GitHub (`Sergei-thinker/design-guard`, публичный) — по решению Сергея.
+✅ Опубликовано 08.12: https://github.com/Sergei-thinker/design-guard (публичный). Осталось проверить установку через `/plugin marketplace add`.
